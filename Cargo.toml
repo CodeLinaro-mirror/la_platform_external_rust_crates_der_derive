@@ -11,9 +11,9 @@
 
 [package]
 edition = "2021"
-rust-version = "1.56"
+rust-version = "1.65"
 name = "der_derive"
-version = "0.6.1"
+version = "0.7.2"
 authors = ["RustCrypto Developers"]
 description = "Custom derive support for the `der` crate's `Choice` and `Sequence` traits"
 documentation = "https://docs.rs/der"
@@ -38,9 +38,6 @@ repository = "https://github.com/RustCrypto/formats/tree/master/der/derive"
 [lib]
 proc-macro = true
 
-[dependencies.proc-macro-error]
-version = "1"
-
 [dependencies.proc-macro2]
 version = "1"
 
@@ -48,5 +45,5 @@ version = "1"
 version = "1"
 
 [dependencies.syn]
-version = "1.0.58"
+version = "2"
 features = ["extra-traits"]
