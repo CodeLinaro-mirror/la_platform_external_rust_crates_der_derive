@@ -1,7 +1,4 @@
 {
-  "module_name_overrides": {
-    "libsyn": "libsyn_deprecated"
-  },
   "package": {
     "der_derive": {
       "device_supported": false,
